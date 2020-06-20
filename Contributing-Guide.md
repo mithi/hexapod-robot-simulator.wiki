@@ -4,7 +4,7 @@ All types of contributions are welcome, no matter how big or small.
 ## Useful things:
 
 - Before contributing, please discuss the change you wish to make in an issue before making this change. Explain what you want to accomplish (e.g the problem you want to solve), why you want to do it, and how would do it. Wait for it to get assigned to you!
-- First-time contributors are welcome! If you need clarification, don't hesitate to ask! There are no stupid questions!
+- First-time contributors are welcome! If you need clarification, don't hesitate to ask! Your PR won't be merged if your build fails.
 - I use automated code formatters ([prettier][prettier_link] for Javascript, [black][black_link] for Python for example) to format my code.
 - I use [code climate][code_climate_link] to check for code smells.
 - Please read [the commit style guide][commit_style_guide_link], the guide which I try to adhere to when wording my commit messages. These are not rules, just a guide.
